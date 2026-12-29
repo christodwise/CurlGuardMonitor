@@ -40,7 +40,6 @@ export const checkUptime = async (url: string): Promise<CheckResult> => {
     };
   } catch (error: unknown) {
     clearTimeout(timeoutId);
-    const end = performance.now();
     
     let errorMessage = "Connection Refused";
     if (error instanceof Error) {
